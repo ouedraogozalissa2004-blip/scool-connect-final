@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SchoolConnect</string>
+
+    <!-- Login -->
+    <string name="login_title">Espace Parent</string>
+    <string name="login_subtitle">Connectez-vous pour suivre la scolarité de votre enfant</string>
+    <string name="email_hint">Adresse e-mail</string>
+    <string name="password_hint">Mot de passe</string>
+    <string name="login_button">Se connecter</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Accueil</string>
+    <string name="nav_grades">Notes</string>
+    <string name="nav_payments">Paiements</string>
+    <string name="nav_absences">Absences</string>
+    <string name="nav_announcements">Annonces</string>
+
+    <!-- Dashboard -->
+    <string name="general_average">Moyenne générale</string>
+    <string name="class_rank">Rang</string>
+    <string name="remaining_balance">Reste à payer</string>
+    <string name="last_grades">Dernières notes</string>
+    <string name="switch_child">Changer d\'enfant</string>
+
+    <!-- Grades -->
+    <string name="quarter_average">Moyenne du trimestre</string>
+
+    <!-- Payments -->
+    <string name="tuition_fee">Frais de scolarité</string>
+    <string name="total_paid">Total versé</string>
+    <string name="download_receipt">Télécharger le reçu</string>
+
+    <!-- Absences -->
+    <string name="total_absences">Absences enregistrées</string>
+    <string name="justified">Justifiée</string>
+    <string name="unjustified">Non justifiée</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Mon profil</string>
+    <string name="change_password">Changer le mot de passe</string>
+    <string name="logout">Déconnexion</string>
+    <string name="current_password">Mot de passe actuel</string>
+    <string name="new_password">Nouveau mot de passe</string>
+    <string name="confirm_password">Confirmer le mot de passe</string>
+    <string name="save">Enregistrer</string>
+    <string name="cancel">Annuler</string>
+
+    <string name="error_generic">Une erreur est survenue. Veuillez réessayer.</string>
+    <string name="error_network">Impossible de joindre le serveur. Vérifiez votre connexion.</string>
+</resources>

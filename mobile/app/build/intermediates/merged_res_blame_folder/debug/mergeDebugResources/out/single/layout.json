@@ -1,0 +1,62 @@
+[
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-mergeDebugResources-40:\\layout\\activity_login.xml",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-mergeDebugResources-40:\\layout\\item_payment.xml",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\layout\\item_payment.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-mergeDebugResources-40:\\layout\\fragment_absences.xml",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\layout\\fragment_absences.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-mergeDebugResources-40:\\layout\\fragment_payments.xml",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\layout\\fragment_payments.xml"
+    },
+    {
+        "merged": "com.ukz.schoolconnect.app-mergeDebugResources-40:/layout/activity_student_picker.xml",
+        "source": "com.ukz.schoolconnect.app-main-43:/layout/activity_student_picker.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-mergeDebugResources-40:\\layout\\item_grade.xml",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\layout\\item_grade.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-mergeDebugResources-40:\\layout\\fragment_announcements.xml",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\layout\\fragment_announcements.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-mergeDebugResources-40:\\layout\\item_child.xml",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\layout\\item_child.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-mergeDebugResources-40:\\layout\\activity_student_picker.xml",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\layout\\activity_student_picker.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-mergeDebugResources-40:\\layout\\fragment_dashboard.xml",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\layout\\fragment_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-mergeDebugResources-40:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-mergeDebugResources-40:\\layout\\activity_settings.xml",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\layout\\activity_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-mergeDebugResources-40:\\layout\\fragment_grades.xml",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\layout\\fragment_grades.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-mergeDebugResources-40:\\layout\\item_absence.xml",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\layout\\item_absence.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-mergeDebugResources-40:\\layout\\item_announcement.xml",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\layout\\item_announcement.xml"
+    }
+]

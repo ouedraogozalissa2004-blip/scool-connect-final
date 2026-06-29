@@ -1,0 +1,150 @@
+[
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-debug-41:\\drawable_bg_card.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\drawable\\bg_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-debug-41:\\drawable_bg_button_primary.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\drawable\\bg_button_primary.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-debug-41:\\layout_fragment_absences.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\layout\\fragment_absences.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-debug-41:\\drawable_ic_lock.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\drawable\\ic_lock.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-debug-41:\\layout_item_payment.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\layout\\item_payment.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-debug-41:\\drawable_ic_dashboard.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\drawable\\ic_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-debug-41:\\drawable_ic_back.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\drawable\\ic_back.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-debug-41:\\layout_activity_settings.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\layout\\activity_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-debug-41:\\xml_network_security_config.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\xml\\network_security_config.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-debug-41:\\layout_activity_student_picker.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\layout\\activity_student_picker.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-debug-41:\\layout_fragment_payments.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\layout\\fragment_payments.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-debug-41:\\drawable_bg_badge_justified.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\drawable\\bg_badge_justified.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-debug-41:\\drawable_ic_person.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\drawable\\ic_person.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-debug-41:\\xml_file_paths.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\xml\\file_paths.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-debug-41:\\layout_fragment_dashboard.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\layout\\fragment_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-debug-41:\\drawable_ic_logout.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\drawable\\ic_logout.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-debug-41:\\drawable_bg_chip_type.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\drawable\\bg_chip_type.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-debug-41:\\drawable_ic_launcher.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\drawable\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-debug-41:\\layout_item_child.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\layout\\item_child.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-debug-41:\\layout_item_grade.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\layout\\item_grade.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-debug-41:\\layout_fragment_announcements.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\layout\\fragment_announcements.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-debug-41:\\drawable_ic_child_placeholder.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\drawable\\ic_child_placeholder.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-debug-41:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-debug-41:\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\menu\\bottom_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-debug-41:\\menu_main_toolbar_menu.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\menu\\main_toolbar_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-debug-41:\\drawable_ic_grades.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\drawable\\ic_grades.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-debug-41:\\layout_item_absence.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\layout\\item_absence.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-debug-41:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-debug-41:\\layout_fragment_grades.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\layout\\fragment_grades.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-debug-41:\\drawable_ic_announcements.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\drawable\\ic_announcements.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-debug-41:\\drawable_bg_badge_unjustified.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\drawable\\bg_badge_unjustified.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-debug-41:\\drawable_ic_payments.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\drawable\\ic_payments.xml"
+    },
+    {
+        "merged": "com.ukz.schoolconnect.app-debug-41:/layout_activity_student_picker.xml.flat",
+        "source": "com.ukz.schoolconnect.app-main-43:/layout/activity_student_picker.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-debug-41:\\layout_item_announcement.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\layout\\item_announcement.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-debug-41:\\drawable_ic_download.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\drawable\\ic_download.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-debug-41:\\drawable_bg_edittext.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\drawable\\bg_edittext.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-debug-41:\\drawable_ic_absences.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.6\\com.ukz.schoolconnect.app-main-43:\\drawable\\ic_absences.xml"
+    }
+]

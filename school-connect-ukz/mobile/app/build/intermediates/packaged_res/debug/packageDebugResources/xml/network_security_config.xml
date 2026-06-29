@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Mode développement : autorise le trafic HTTP non chiffré vers n'importe
+         quelle adresse (serveur "php artisan serve" en local ou sur le réseau Wi-Fi).
+         À restreindre/retirer si l'API est un jour servie en HTTPS en production. -->
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>
